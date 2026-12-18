@@ -1,17 +1,27 @@
-# u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d
+# Houseplant's One-Line Complaint
 
 [![make.fun · u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
 [![rank](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/leopad12121/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/rank.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
 [![reward](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/leopad12121/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/reward.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
 
-Houseplant's One-Line Complaint: Comedy Sprint: a small deterministic Python program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Picked from drafted candidates (see `CANDIDATES.md`) and revised once before building.
+One complaint, in the plant's own voice, written by a
+small deterministic program into `entry.txt` inside
+the runner's output directory.
 
-## Run it
+A week without water, a thriving cactus nearby, and a
+contract the owner apparently never read. The drafts
+and the reasoning behind the pick live in
+`CANDIDATES.md`; the winner gained its day count in a
+single revision pass.
+
+## Running it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
-ls ./out
+cat ./out/entry.txt
 ```
+
+Standard library only, nothing to install.
 
 ---
 

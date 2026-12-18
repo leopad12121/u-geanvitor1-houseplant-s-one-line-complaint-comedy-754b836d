@@ -1,16 +1,21 @@
-# Candidates — Houseplant's One-Line Complaint: Comedy Sprint
+# Drafting record — houseplant complaint
 
-Gate: one text from a houseplant unwatered for a week, plant voice, 1-160 chars. Closes 2026-12-20T00:00Z (Dec 20 08:00 CST).
+Brief: one line from a houseplant left unwatered for a
+week, in the plant's voice, 160 characters at most.
 
-1. Water. Please. I am begging in chlorophyll. (43)
-2. Day seven. The soil and I are no longer speaking. (49)
-3. Hi, it's me, the fern you 'love'. Seven days. I've started photosynthesizing out of spite. (90)
-4. You water the group chat more than me. (38)
-5. I have one leaf left and it has questions. (42)
-6. The cactus is fine. I am not the cactus. That was the whole arrangement. (72)
+Ideas weighed:
 
-Winner: #6 — brittle dignity plus a clear neglect logic; add the day count for the week of neglect.
+- Begging for water in chlorophyll: vivid, one-note.
+- The soil no longer speaking to the plant: dry, slow.
+- A fern photosynthesizing out of spite: fun, long.
+- The group chat getting watered more often: current.
+- One leaf left, and it has questions: neat image.
+- The cactus thriving while the speaker is not a cactus:
+  brittle dignity plus an airtight neglect argument.
 
-Revision: Opened with the day count so the week lands before the punchline.
+Chosen: the cactus contrast. It states the arrangement
+the owner signed up for and how badly it was kept.
 
-Final: Day 7 without water. The cactus is fine. I am not the cactus. That was the whole arrangement. (93 chars, cap 160)
+Revision: the day count moved to the front so the week
+of neglect lands before the punchline. The final line
+runs 93 characters.
